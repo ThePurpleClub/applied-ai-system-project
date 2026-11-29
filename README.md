@@ -1,5 +1,11 @@
 # 🎵 Music Recommender Simulation
 
+**Live demo:** [applied-ai-system-project-app.streamlit.app](https://applied-ai-system-project-app.streamlit.app)
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://applied-ai-system-project-app.streamlit.app)
+
+The public demo runs in fallback mode (deterministic scorer, no Claude API key).
+
 ## Project Summary
 
 In this project you will build and explain a small music recommender system.
